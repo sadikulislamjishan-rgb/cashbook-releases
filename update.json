@@ -1,7 +1,7 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0.0",
+  "versionCode": 2,
+  "versionName": "1.1.0",
   "minVersionCode": 0,
-  "apkUrl": "https://github.com/sadikulislamjishan-rgb/cashbook-releases/releases/download/v1.0.0/CashBook-1.0.0.apk",
-  "notes": "• First release"
+  "apkUrl": "https://github.com/sadikulislamjishan-rgb/cashbook-releases/releases/download/v1.1.0/CashBook-1.1.0.apk",
+  "notes": "• Retro theme shadow fixed\n• UI improvements"
 }
